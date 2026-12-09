@@ -1,0 +1,125 @@
+{% assign member = include.member %}
+
+<article class="lab-person">
+
+  {% if member.photo and member.photo != empty %}
+
+  <div class="lab-person-photo">
+
+    <img
+      src="{{ site.baseurl }}/images/teampic/{{ member.photo }}"
+      alt="{{ member.name | escape }}"
+      loading="lazy"
+      onerror="this.parentElement.hidden=true;">
+
+  </div>
+
+  {% endif %}
+
+  <div class="lab-person-body">
+
+    <h3>{{ member.name | escape }}</h3>
+
+    {% if member.info and member.info != empty %}
+
+    <p class="lab-person-role">
+      {{ member.info }}
+    </p>
+
+    {% endif %}
+
+    {% if member.duration and member.duration != empty %}
+
+    <p class="lab-person-role">
+      {{ member.duration }}
+    </p>
+
+    {% endif %}
+
+    {% if include.kind == "student" %}
+
+      {% if member.supervisors and member.supervisors.size > 0 %}
+
+      <p>
+        <strong>
+          {% if member.supervisors.size > 1 %}
+            Supervisors:
+          {% else %}
+            Supervisor:
+          {% endif %}
+        </strong>
+
+        {{ member.supervisors | join: ", " | escape }}
+      </p>
+
+      {% elsif member.education1 %}
+
+      <p>{{ member.education1 }}</p>
+
+      {% endif %}
+
+      {% if member.projects and member.projects.size > 0 %}
+
+      <p><strong>Research projects:</strong></p>
+
+      <ul>
+
+        {% for project in member.projects %}
+
+        <li>
+
+          {{ project.title | escape }}
+
+          {% if project.status == "previous" %}
+          <small class="lab-muted">(Previous project)</small>
+          {% endif %}
+
+        </li>
+
+        {% endfor %}
+
+      </ul>
+
+      {% endif %}
+
+    {% elsif include.kind == "collaborator" %}
+
+      {% assign profile_fields = "research1|research2|research3|research4|research5" | split: "|" %}
+
+      <ul>
+
+        {% for field in profile_fields %}
+
+          {% assign detail = member[field] %}
+
+          {% if detail and detail != empty %}
+          <li>{{ detail }}</li>
+          {% endif %}
+
+        {% endfor %}
+
+      </ul>
+
+    {% else %}
+
+      {% assign profile_fields = "education1|education2|education3|education4|education5" | split: "|" %}
+
+      <ul>
+
+        {% for field in profile_fields %}
+
+          {% assign detail = member[field] %}
+
+          {% if detail and detail != empty %}
+          <li>{{ detail }}</li>
+          {% endif %}
+
+        {% endfor %}
+
+      </ul>
+
+    {% endif %}
+
+  </div>
+
+</article>

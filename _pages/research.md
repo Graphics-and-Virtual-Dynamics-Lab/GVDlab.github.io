@@ -1,258 +1,244 @@
 ---
 title: "GVD Lab - Research"
 layout: gridlay
-excerpt: "Explore crowd simulation, immersive environments, human navigation, and digital twins at GVD Lab."
+excerpt: "Research at the Graphics and Virtual Dynamics Lab."
 sitemap: false
 permalink: /research/
 ---
 
-<div class="gvd-page" markdown="0">
+<div class="lab-page" markdown="0">
 
-<section class="gvd-page-hero">
+<header class="lab-page-title">
 
-<p class="gvd-eyebrow">GVD Lab · Research directions</p>
+<h1>Research</h1>
 
-<h1>Understanding people.<br><span>Simulating worlds.</span></h1>
+</header>
 
-<p>We explore computational models of human behavior, intelligent virtual characters, immersive interactions, and the relationship between people and built environments.</p>
+<p>
+The Graphics and Virtual Dynamics Lab studies virtual characters,
+crowd dynamics, human-building interaction, serious games,
+and immersive virtual environments.
+</p>
 
-<div class="gvd-page-actions">
+<p>
+Our research combines computational modeling, simulation,
+computer graphics, and virtual reality to study human
+behavior within digital and physical environments.
+</p>
 
-<a class="gvd-action" href="#research-areas">Explore research areas &darr;</a>
+<nav class="lab-inline-nav" aria-label="Research areas">
 
-<a class="gvd-action gvd-action-outline" href="{{ '/publications/' | relative_url }}">View publications &rarr;</a>
+<a href="#crowd-dynamics">Crowd Dynamics</a>
+<a href="#human-building">Human-Building Interaction</a>
+<a href="#digital-twins">Digital Twins</a>
+<a href="#virtual-reality">Virtual Reality</a>
+
+</nav>
+
+<section class="lab-research-row" id="crowd-dynamics">
+
+<figure>
+
+<img
+src="{{ '/images/sliderpic/lab-slider-17.jpg' | relative_url }}"
+alt="Virtual pedestrian crowd simulation"
+loading="lazy">
+
+</figure>
+
+<div>
+
+<h2>Crowd Simulation and Dynamics</h2>
+
+<p>
+We develop computational models to simulate and interpret
+human behavior within crowds. Our research investigates
+pedestrian movement, navigation, social interactions,
+and collective behavior in complex environments.
+</p>
+
+<p>
+Applications include interactive virtual environments,
+architectural design, and emergency evacuation planning.
+</p>
+
+<p><strong>Related publication</strong></p>
+
+<p>
+
+<a href="https://doi.org/10.1002/cav.70149">
+
+Realistic Trail Following Behavior in a Dynamically
+Deformable Terrain Using Terrain-Based Penalty Fields
+
+</a>
+
+</p>
 
 </div>
 
 </section>
 
-<!-- RESEARCH OVERVIEW -->
+<section class="lab-research-row" id="human-building">
 
-<section class="gvd-page-section">
+<figure>
 
-<p class="gvd-page-kicker">Our approach</p>
+<img
+src="{{ '/images/sliderpic/lab-slider-2.jpg' | relative_url }}"
+alt="Floorplan analysis and spatial representations"
+loading="lazy">
 
-<h2>Where people and virtual worlds meet.</h2>
+</figure>
 
-<div class="gvd-panel">
+<div>
 
-<p>Our lab operates at the exciting intersection of modeling and simulation of <strong>virtual characters</strong>, <strong>human-building interaction</strong>, <strong>serious games</strong>, and <strong>immersive crowds and environments</strong>.</p>
+<h2>Human-Building Interaction</h2>
 
-<p>We specialize in developing sophisticated computational models designed to realistically simulate and interpret complex human behaviors within crowds.</p>
+<p>
+We investigate the relationship between people and built
+environments, including how individuals perceive,
+navigate, and interact with architectural spaces.
+</p>
 
-<p>These models have broad applications, ranging from immersive games and interactive virtual environments to smart architectural designs and emergency evacuation planning.</p>
+<p>
+Computational simulations allow us to study the influence
+of spatial design on human movement and behavior.
+</p>
 
-<p>Leveraging advanced VR frameworks, we systematically evaluate how crowds perceive and interact with digital spaces, enabling a deeper understanding of human behavior and enhancing the accuracy of simulations.</p>
+<p><strong>Related publication</strong></p>
 
-<p>We utilize crowds as dynamic instruments for data-driven evaluation of <strong>3D digital twin environments</strong>, thereby bridging the gap between simulated scenarios and real-world applications.</p>
+<p>
 
-</div>
+<a href="https://dl.acm.org/doi/abs/10.1145/3274247.3274503">
 
-</section>
+Interactive Spatial Analytics for Human-Aware Building Design
 
-<!-- RESEARCH AREAS -->
+</a>
 
-<section class="gvd-page-section" id="research-areas">
-
-<p class="gvd-page-kicker">Core research areas</p>
-
-<h2>What we investigate.</h2>
-
-<div class="gvd-two-grid">
-
-<article class="gvd-research-card">
-
-<div class="gvd-research-image">
-
-<img src="{{ '/images/sliderpic/lab-slider-17.jpg' | relative_url }}" alt="Virtual pedestrian crowd simulation" loading="lazy">
-
-</div>
-
-<div class="gvd-research-body">
-
-<span class="gvd-label">Research area 01</span>
-
-<h3>Crowd Simulation &amp; Dynamics</h3>
-
-<p>Developing computational models of collective human behavior, pedestrian navigation, social interactions, and movement within complex environments. Our work investigates how virtual crowds perceive their surroundings and respond to changing conditions.</p>
-
-</div>
-
-</article>
-
-<article class="gvd-research-card">
-
-<div class="gvd-research-image">
-
-<img src="{{ '/images/sliderpic/lab-slider-3.jpg' | relative_url }}" alt="Virtual human navigation in a digital environment" loading="lazy">
-
-</div>
-
-<div class="gvd-research-body">
-
-<span class="gvd-label">Research area 02</span>
-
-<h3>Human-Building Interaction</h3>
-
-<p>Investigating how people perceive, navigate, and interact with architectural spaces. Simulation-based approaches support the evaluation of spatial design, human movement, and the relationship between virtual occupants and their environments.</p>
-
-</div>
-
-</article>
-
-<article class="gvd-research-card">
-
-<div class="gvd-research-image">
-
-<img src="{{ '/images/sliderpic/lab-slider-18.jpg' | relative_url }}" alt="Digital environment and pedestrian trajectory analysis" loading="lazy">
-
-</div>
-
-<div class="gvd-research-body">
-
-<span class="gvd-label">Research area 03</span>
-
-<h3>Digital Twins &amp; Spatial Analytics</h3>
-
-<p>Using virtual representations of physical environments and simulated human behavior to explore human-centered design. These computational environments provide opportunities for data-driven evaluation of spatial interactions and real-world scenarios.</p>
-
-</div>
-
-</article>
-
-<article class="gvd-research-card">
-
-<div class="gvd-research-image">
-
-<img src="{{ '/images/sliderpic/lab-slider-1.png' | relative_url }}" alt="Interactive virtual environment research" loading="lazy">
-
-</div>
-
-<div class="gvd-research-body">
-
-<span class="gvd-label">Research area 04</span>
-
-<h3>Virtual Reality &amp; Interactive Worlds</h3>
-
-<p>Exploring embodied experiences, serious games, realistic virtual characters, and human-agent interactions. Our research investigates how people engage with shared immersive spaces and intelligent digital characters.</p>
-
-</div>
-
-</article>
+</p>
 
 </div>
 
 </section>
 
-<!-- IMMERSIVE RESEARCH -->
+<section class="lab-research-row" id="digital-twins">
 
-<section class="gvd-page-section">
+<figure>
 
-<p class="gvd-page-kicker">Immersive technologies</p>
+<img
+src="{{ '/images/sliderpic/lab-slider-18.jpg' | relative_url }}"
+alt="Digital environment and pedestrian trajectory analysis"
+loading="lazy">
 
-<h2>Embodiment in virtual reality.</h2>
+</figure>
 
-<div class="gvd-panel">
+<div>
 
-<p>We are also working with <strong>embodiment in VR</strong> within shared virtual spaces, where virtual characters and embodied users coexist and interact through deeply immersive experiences.</p>
+<h2>Digital Twins</h2>
 
-<p>Our efforts focus on ensuring these interactions are highly realistic, incorporating nuanced social behaviors and photorealistic virtual characters.</p>
+<p>
+We utilize crowds as dynamic instruments for data-driven
+evaluation of 3D digital twin environments, bridging
+the gap between simulated scenarios and real-world
+applications.
+</p>
 
-<p>Our integrative approach not only contributes to the scientific foundations of crowd dynamics but also fosters the development of practical tools for safer, more intuitive, and emotionally-responsive virtual spaces.</p>
+<p>
+Our research explores how virtual representations of
+physical environments can support the study of pedestrian
+movement and spatial interactions.
+</p>
 
-</div>
+<p><strong>Related publications</strong></p>
 
-</section>
+<ul>
 
-<!-- APPLICATIONS -->
+<li>
 
-<section class="gvd-page-section">
+<a href="https://doi.org/10.1080/10095020.2025.2600195">
 
-<p class="gvd-page-kicker">Research applications</p>
+Digital Twin-Based Evaluation of Tactical Interventions
+for High-Density Pedestrian Environments
 
-<h2>From virtual models to real-world insights.</h2>
+</a>
 
-<div class="gvd-two-grid">
+</li>
 
-<article class="gvd-panel">
+<li>
 
-<h3>Architectural Design</h3>
+<a href="https://link.springer.com/chapter/10.1007/978-3-031-43699-4_40">
 
-<p>Exploring human-centered approaches to spatial planning and the evaluation of built environments.</p>
+Digital Twins: Simulating Robot-Human Sidewalk Interactions
 
-</article>
+</a>
 
-<article class="gvd-panel">
+</li>
 
-<h3>Pedestrian Navigation</h3>
-
-<p>Investigating how individuals and crowds move through complex environments.</p>
-
-</article>
-
-<article class="gvd-panel">
-
-<h3>Immersive Experiences</h3>
-
-<p>Supporting believable interactions between virtual characters and embodied users in digital spaces.</p>
-
-</article>
-
-<article class="gvd-panel">
-
-<h3>Interactive Simulation</h3>
-
-<p>Connecting computational models with interactive environments to study human behavior and movement.</p>
-
-</article>
+</ul>
 
 </div>
 
 </section>
 
-<!-- FEATURED PUBLICATION -->
+<section class="lab-research-row" id="virtual-reality">
 
-<section class="gvd-page-section">
+<figure>
 
-<p class="gvd-page-kicker">Research recognition</p>
+<img
+src="{{ '/images/sliderpic/lab-slider-3.jpg' | relative_url }}"
+alt="Virtual outdoor environment with simulated characters"
+loading="lazy">
 
-<h2>Award-winning research.</h2>
+</figure>
 
-<div class="gvd-panel">
+<div>
 
-<span class="gvd-label">Best Paper Award · CASAXR 2026</span>
+<h2>Virtual Reality and Virtual Characters</h2>
 
-<h3>Realistic Trail Following Behavior in a Dynamically Deformable Terrain Using Terrain-Based Penalty Fields</h3>
+<p>
+We study embodiment in shared virtual spaces, where virtual
+characters and embodied users coexist and interact through
+immersive experiences.
+</p>
 
-<p><strong>Hamza Noor and Muhammad Usman</strong></p>
+<p>
+Our research investigates realistic social behaviors,
+photorealistic virtual characters, and human-agent
+interactions.
+</p>
 
-<p>Recognized with a Best Paper Award at the 39th International Conference on Computer Animation, Social Agents, and Extended Reality, held in Geneva, Switzerland.</p>
+<p><strong>Related publication</strong></p>
 
-<div class="gvd-page-actions">
+<p>
 
-<a class="gvd-action gvd-action-dark" href="https://doi.org/10.1002/cav.70149" target="_blank" rel="noopener noreferrer">Read the paper &#8599;</a>
+<a href="https://dl.acm.org/doi/abs/10.1145/3581641.3584045">
 
-<a class="gvd-action" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+The Importance of Multimodal Emotion Conditioning and
+Affect Consistency for Embodied Conversational Agents
 
-</div>
+</a>
+
+</p>
 
 </div>
 
 </section>
 
-<!-- JOIN THE LAB -->
+<section class="lab-section">
 
-<section class="gvd-page-section">
+<h2>Publications</h2>
 
-<div class="gvd-note">
+<p>
+For a complete list of research papers, conference
+contributions, and patents, visit our Publications page.
+</p>
 
-<h3 style="margin-top:0;color:#102441;font-weight:800;">Explore research opportunities.</h3>
+<a class="lab-button"
+href="{{ '/publications/' | relative_url }}">
 
-<p>Interested in contributing to the next generation of virtual environments, human-centered simulations, and immersive experiences?</p>
+View publications
 
-<a class="gvd-action gvd-action-dark" href="{{ '/open-positions' | relative_url }}">Join GVD Lab &rarr;</a>
-
-</div>
+</a>
 
 </section>
 

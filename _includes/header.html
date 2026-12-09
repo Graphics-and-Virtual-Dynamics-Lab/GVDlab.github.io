@@ -1,70 +1,85 @@
-<nav class="navbar navbar-default navbar-fixed-top gvd-navbar" aria-label="Main navigation">
-  <div class="container-fluid gvd-nav-container">
+<header class="lab-header">
 
-    <div class="navbar-header">
+  <div class="container-fluid">
 
-      <button
-        type="button"
-        class="navbar-toggle collapsed"
-        data-toggle="collapse"
-        data-target="#navbar-collapse-1"
-        aria-expanded="false"
-        aria-controls="navbar-collapse-1">
+    <div class="lab-header-top">
 
-        <span class="sr-only">Toggle navigation</span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
+      <a class="lab-brand"
+         href="{{ '/' | relative_url }}"
+         aria-label="GVD Lab homepage">
 
-      </button>
-
-      <a class="navbar-brand gvd-brand"
-         href="{{ '/' | relative_url }}">
-
-        <span class="gvd-brand-mark" aria-hidden="true">GVD</span>
-
-        <span class="gvd-brand-text">
-          <strong>GVD Lab</strong>
-          <small>Ontario Tech University</small>
-        </span>
+        <img
+          src="{{ '/images/logopic/lab-logo-withName.png' | relative_url }}"
+          alt="Graphics and Virtual Dynamics Lab">
 
       </a>
 
+      <div class="lab-affiliation">
+
+        <a href="https://ontariotechu.ca/">
+          Ontario Tech University
+        </a>
+
+        <br>
+
+        <a href="https://science.ontariotechu.ca/index.php">
+          Faculty of Science
+        </a>
+
+      </div>
+
     </div>
 
-    <div class="collapse navbar-collapse" id="navbar-collapse-1">
+    <nav class="lab-navigation" aria-label="Main navigation">
 
-      <ul class="nav navbar-nav navbar-right">
+      <ul class="lab-nav-list">
 
-        <li{% if page.url == '/' %} class="active"{% endif %}>
-          <a href="{{ '/' | relative_url }}">Home</a>
+        <li>
+          <a href="{{ '/' | relative_url }}"
+            {% if page.url == '/' %}aria-current="page"{% endif %}>
+            Home
+          </a>
         </li>
 
-        <li{% if page.url contains '/research' %} class="active"{% endif %}>
-          <a href="{{ '/research/' | relative_url }}">Research</a>
+        <li>
+          <a href="{{ '/research/' | relative_url }}"
+            {% if page.url contains '/research' %}aria-current="page"{% endif %}>
+            Research
+          </a>
         </li>
 
-        <li{% if page.url contains '/team' %} class="active"{% endif %}>
-          <a href="{{ '/team/' | relative_url }}">Team</a>
+        <li>
+          <a href="{{ '/team/' | relative_url }}"
+            {% if page.url contains '/team' %}aria-current="page"{% endif %}>
+            People
+          </a>
         </li>
 
-        <li{% if page.url contains '/publications' %} class="active"{% endif %}>
-          <a href="{{ '/publications/' | relative_url }}">Publications</a>
+        <li>
+          <a href="{{ '/publications/' | relative_url }}"
+            {% if page.url contains '/publications' %}aria-current="page"{% endif %}>
+            Publications
+          </a>
         </li>
 
-        <li{% if page.url contains '/funding' %} class="active"{% endif %}>
-          <a href="{{ '/funding/' | relative_url }}">Funding</a>
+        <li>
+          <a href="{{ '/open-positions' | relative_url }}"
+            {% if page.url contains '/open-positions' %}aria-current="page"{% endif %}>
+            Open Positions
+          </a>
         </li>
 
-        <li class="gvd-nav-join{% if page.url contains '/open-positions' %} active{% endif %}">
-          <a href="{{ '/open-positions' | relative_url }}">
-            Join the lab &rarr;
+        <li>
+          <a href="{{ '/funding/' | relative_url }}"
+            {% if page.url contains '/funding' %}aria-current="page"{% endif %}>
+            Funding Support
           </a>
         </li>
 
       </ul>
 
-    </div>
+    </nav>
 
   </div>
-</nav>
+
+</header>

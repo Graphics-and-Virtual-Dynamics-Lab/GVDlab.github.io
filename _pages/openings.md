@@ -1,177 +1,327 @@
 ---
 title: "GVD Lab - Open Positions"
 layout: gridlay
-excerpt: "Explore research and graduate opportunities at GVD Lab."
+excerpt: "Graduate, postdoctoral, and undergraduate research opportunities."
 sitemap: false
 permalink: /open-positions
 ---
 
-<div class="gvd-page" markdown="0">
+<div class="lab-page" markdown="0">
 
-<section class="gvd-page-hero">
+<header class="lab-page-title">
 
-<p class="gvd-eyebrow">GVD Lab · Research opportunities</p>
+<h1>Open Positions</h1>
 
-<h1>Build the future <span>with us.</span></h1>
+</header>
 
-<p>We are currently open for Master, PhD, and postdoctoral applications. Our available positions are primarily related to Immersive Crowds and Crowd Dynamics research projects.</p>
+<p>
 
-<div class="gvd-page-actions">
-<a class="gvd-action" href="#available-positions">Explore opportunities &darr;</a>
-<a class="gvd-action gvd-action-outline" href="{{ '/team/' | relative_url }}">Meet our team &rarr;</a>
-</div>
+<strong>
+We are currently open for Master's, PhD, and postdoctoral
+applications. The positions are mostly related to
+Immersive Crowds and Crowd Dynamics projects.
+</strong>
 
-</section>
+</p>
 
-<section class="gvd-page-section">
+<p>
 
-<p class="gvd-page-kicker">Join our research community</p>
-<h2>Who we are looking for.</h2>
+Are you passionate about interactive graphics, immersive
+VR/AR experiences, and fascinated by the potential of
+technology to bring virtual worlds to life?
 
-<div class="gvd-panel">
+Our lab is looking for creative, enthusiastic individuals
+eager to push the boundaries of crowd simulation,
+virtual reality, and interactive digital environments.
 
-<p>Are you passionate about interactive graphics, immersive VR/AR experiences, and fascinated by the potential of technology to bring virtual worlds to life?</p>
+</p>
 
-<p>Our lab is looking for creative, enthusiastic individuals eager to push the boundaries of crowd simulation, virtual reality, and interactive digital environments.</p>
+<p>
 
-<p>We are generally looking for individuals with skillsets in tools and platforms such as:</p>
+We are generally looking for individuals with experience
+in tools and platforms such as Unreal Engine, Unity3D,
+VR/AR toolkits, 3D character modeling, motion capture,
+and other related technologies.
 
-<div class="gvd-skill-list">
-<span>Unreal Engine</span>
-<span>Unity3D</span>
-<span>Virtual Reality</span>
-<span>Augmented Reality</span>
-<span>3D Character Modeling</span>
-<span>Motion Capture</span>
-<span>Interactive Graphics</span>
-<span>Crowd Simulation</span>
-</div>
+</p>
 
-<p style="margin-top:20px;">If you have the background, we would love to hear from you!</p>
+<nav class="lab-inline-nav" aria-label="Available positions">
 
-</div>
-</section>
+<a href="#postdoctoral">Postdoctoral Positions</a>
+<a href="#graduate">Master's and PhD Positions</a>
+<a href="#undergraduate">Undergraduate Honours Thesis</a>
 
-<section class="gvd-page-section" id="available-positions">
+</nav>
 
-<p class="gvd-page-kicker">Available opportunities</p>
+<section class="lab-position" id="postdoctoral">
 
-<h2>Find your research pathway.</h2>
+<h2>Postdoctoral Positions</h2>
 
-<!-- POSTDOCTORAL POSITIONS -->
+<p>
 
-<article class="gvd-position-card">
+We welcome postdoctoral researchers interested in crowd
+simulation, virtual reality, and emotionally-aware
+virtual environments.
 
-<span class="gvd-label">Postdoctoral research</span>
+</p>
 
-<h3>Postdoc Positions</h3>
+<p>
 
-<p>We are excited to welcome talented postdoctoral researchers who are ready to take their careers to the next level in the fields of crowd simulation, virtual reality, and emotionally-aware virtual environments.</p>
+To express your interest, please email the following:
 
-<p>To express your interest, please send us an email with the subject line <strong>Application for Postdoc</strong>.</p>
-
-<p><strong>Application materials:</strong></p>
+</p>
 
 <ul>
+
 <li>Curriculum vitae (CV).</li>
+
 <li>Academic transcripts.</li>
-<li>A brief description of the research project you are excited to work on.</li>
+
+<li>A brief description of the research project you would like to pursue.</li>
+
 </ul>
 
-<p>We especially encourage postdocs with fellowships. Consider exploring funding opportunities such as:</p>
+<div class="lab-application-details">
+
+<p>
+
+<strong>Email:</strong><br>
+
+<a href="mailto:muhammad.usman8@ontariotechu.net">
+
+muhammad.usman8@ontariotechu.net
+
+</a>
+
+</p>
+
+<p>
+
+<strong>Subject:</strong> Application for Postdoc
+
+</p>
+
+</div>
+
+<a class="lab-button"
+href="mailto:muhammad.usman8@ontariotechu.net?subject=Application%20for%20Postdoc">
+
+Apply by email
+
+</a>
+
+<h3 style="margin-top:25px;">
+
+Fellowship Opportunities
+
+</h3>
+
+<p>
+
+We especially encourage applications from postdoctoral
+researchers with fellowships. Please consult the official
+funding websites for current opportunities and deadlines.
+
+</p>
 
 <ul>
-<li><a href="https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp">NSERC Postdoctoral Research Award</a>.</li>
-<li><a href="https://banting.fellowships-bourses.gc.ca/en/home-accueil.html">Banting Postdoctoral Fellowship information</a>.</li>
+
+<li>
+
+<a href="https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp">
+
+NSERC Postdoctoral Research Award
+
+</a>
+
+</li>
+
+<li>
+
+<a href="https://banting.fellowships-bourses.gc.ca/en/home-accueil.html">
+
+Banting Postdoctoral Fellowship information
+
+</a>
+
+</li>
+
 </ul>
 
-<p><strong>Be mindful of application deadlines and confirm current program availability.</strong> International applicants should also explore fellowships available in their home countries for outbound postdoctoral researchers.</p>
+<p>
 
-<div class="gvd-page-actions">
+International applicants should also explore fellowship
+opportunities available in their home countries.
 
-<a class="gvd-action gvd-action-dark" href="mailto:muhammad.usman8@ontariotechu.net?subject=Application%20for%20Postdoc">Apply for postdoctoral research &#8599;</a>
-
-</div>
-
-</article>
-
-<!-- GRADUATE POSITIONS -->
-
-<article class="gvd-position-card">
-
-<span class="gvd-label">Graduate studies</span>
-
-<h3>Master's and PhD Positions</h3>
-
-<p>Thinking of graduate studies with a funded opportunity? Our graduate students are supported through Research Assistantships and/or scholarships.</p>
-
-<p>While admission is competitive, you significantly boost your chances by securing external funding or scholarships.</p>
-
-<p>Interested in joining us? Send an email with the subject line <strong>Graduate Admission</strong>.</p>
-
-<p><strong>Application materials:</strong></p>
-
-<ul>
-<li>Curriculum vitae (CV).</li>
-<li>Academic transcripts.</li>
-<li>A brief outline of a potential research project you are excited about.</li>
-</ul>
-
-<div class="gvd-note">
-
-<p><strong>Important:</strong> Admissions are managed by Graduate Studies at Ontario Tech University. Applicants must follow the university's formal admission process.</p>
-
-</div>
-
-<p style="margin-top:20px;"><strong>Graduate program information:</strong></p>
-
-<ul>
-<li><a href="https://gradstudies.ontariotechu.ca/future_students/programs/doctoral_programs/computer_science/index.php">PhD in Computer Science</a>.</li>
-<li><a href="https://gradstudies.ontariotechu.ca/future_students/programs/masters_programs/computer_science/index.php">MSc in Computer Science</a>.</li>
-<li><a href="https://gradstudies.ontariotechu.ca/current_students/tuition-fees/index.php">Graduate tuition and fees</a>.</li>
-</ul>
-
-<p>Computer Science graduate programs follow a flat fee structure. Please consult the university's tuition information for details.</p>
-
-<div class="gvd-page-actions">
-
-<a class="gvd-action gvd-action-dark" href="mailto:muhammad.usman8@ontariotechu.net?subject=Graduate%20Admission">Express your interest &#8599;</a>
-
-</div>
-
-</article>
-
-<!-- UNDERGRADUATE RESEARCH -->
-
-<article class="gvd-position-card">
-
-<span class="gvd-label">Undergraduate research</span>
-
-<h3>Undergraduate Honours Thesis</h3>
-
-<p>Ontario Tech University undergraduates looking to dive deeper into the exciting world of crowd dynamics, immersive technologies, and interactive graphics are warmly invited to complete their Honours Thesis in our lab.</p>
-
-<p>Send an email with the subject line <strong>BS Honours Thesis</strong>, or feel free to drop by Dr. Usman's office at U2063 in the Science Building.</p>
-
-<p>Let's discuss your ideas and set the stage for an inspiring academic journey!</p>
-
-<div class="gvd-page-actions">
-
-<a class="gvd-action gvd-action-dark" href="mailto:muhammad.usman8@ontariotechu.net?subject=BS%20Honours%20Thesis">Discuss your thesis project &#8599;</a>
-
-</div>
-
-</article>
+</p>
 
 </section>
 
-<section class="gvd-page-section">
+<section class="lab-position" id="graduate">
 
-<div class="gvd-panel" style="text-align:center;">
+<h2>Graduate Positions (Master's and PhD)</h2>
 
-<img src="{{ '/images/logopic/lab-logo-withName.png' | relative_url }}" alt="Graphics and Virtual Dynamics Lab" style="width:100%;max-width:350px;">
+<p>
+
+Our graduate students are supported through Research
+Assistantships and/or scholarships. Admission is
+competitive, and applicants are encouraged to explore
+external funding and scholarship opportunities.
+
+</p>
+
+<p>
+
+Interested applicants should provide:
+
+</p>
+
+<ul>
+
+<li>Curriculum vitae (CV).</li>
+
+<li>Academic transcripts.</li>
+
+<li>A brief outline of a potential research project.</li>
+
+</ul>
+
+<div class="lab-application-details">
+
+<p>
+
+<strong>Email:</strong><br>
+
+<a href="mailto:muhammad.usman8@ontariotechu.net">
+
+muhammad.usman8@ontariotechu.net
+
+</a>
+
+</p>
+
+<p>
+
+<strong>Subject:</strong> Graduate Admission
+
+</p>
 
 </div>
+
+<a class="lab-button"
+href="mailto:muhammad.usman8@ontariotechu.net?subject=Graduate%20Admission">
+
+Apply by email
+
+</a>
+
+<h3 style="margin-top:25px;">
+
+University Admission Requirements
+
+</h3>
+
+<p>
+
+Admissions are managed by Graduate Studies at Ontario
+Tech University. Applicants must also follow the
+university's formal admission process.
+
+</p>
+
+<ul>
+
+<li>
+
+<a href="https://gradstudies.ontariotechu.ca/future_students/programs/doctoral_programs/computer_science/index.php">
+
+PhD in Computer Science
+
+</a>
+
+</li>
+
+<li>
+
+<a href="https://gradstudies.ontariotechu.ca/future_students/programs/masters_programs/computer_science/index.php">
+
+MSc in Computer Science
+
+</a>
+
+</li>
+
+<li>
+
+<a href="https://gradstudies.ontariotechu.ca/current_students/tuition-fees/index.php">
+
+Graduate tuition and fees
+
+</a>
+
+</li>
+
+</ul>
+
+<p>
+
+Computer Science graduate programs follow a flat fee
+structure. Please consult the university's tuition
+information for further details.
+
+</p>
+
+</section>
+
+<section class="lab-position" id="undergraduate">
+
+<h2>Undergraduate Honours Thesis</h2>
+
+<p>
+
+Ontario Tech University undergraduates interested in
+crowd dynamics, immersive technologies, and interactive
+graphics are invited to complete their Honours Thesis
+within the lab.
+
+</p>
+
+<p>
+
+Students can contact Dr. Usman by email or visit
+his office at U2063 in the Science Building to
+discuss potential research projects.
+
+</p>
+
+<div class="lab-application-details">
+
+<p>
+
+<strong>Email:</strong><br>
+
+<a href="mailto:muhammad.usman8@ontariotechu.net">
+
+muhammad.usman8@ontariotechu.net
+
+</a>
+
+</p>
+
+<p>
+
+<strong>Subject:</strong> BS Honours Thesis
+
+</p>
+
+</div>
+
+<a class="lab-button"
+href="mailto:muhammad.usman8@ontariotechu.net?subject=BS%20Honours%20Thesis">
+
+Contact by email
+
+</a>
 
 </section>
 
