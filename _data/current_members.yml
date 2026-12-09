@@ -1,4 +1,3 @@
-
 # ==========================================
 # PhD STUDENTS
 # ==========================================
@@ -69,4 +68,16 @@
 # ==========================================
 # VISITING STUDENTS
 # ==========================================
-# No visiting students submitted yet.
+
+- name: Hoorish Ahmad
+  category: Visiting
+  photo: HoorishA.png
+  info: Visiting Student
+  email:
+  number_educ: 1
+  education1: "Supervisor: Dr. Muhammad Usman"
+  supervisors:
+    - "Dr. Muhammad Usman"
+  projects:
+    - title: "Beyond Navigation: Reinforcement Learning for Activity-Based Virtual Crowds (Collective Task Execution)"
+      status: current
