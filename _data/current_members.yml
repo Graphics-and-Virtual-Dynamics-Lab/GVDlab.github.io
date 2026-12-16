@@ -36,7 +36,7 @@
 
 - name: Oluwasenun Emmanuel Alagbe
   category: Masters
-  photo: OAlagbe.jpg
+  photo: OAlgbae.png
   info: Masters in Computer Science
   email:
   number_educ: 1
@@ -46,6 +46,33 @@
     - "Prof. Annie En-Shiun Lee"
   projects:
     - title: "Adapting speech driven 3D faces to low resource languages under weak lip supervision"
+      status: current
+
+- name: Hoorish Ahmad
+  category: Masters
+  photo: HoorishA.png
+  info: Master's Student
+  email:
+  number_educ: 1
+  education1: "Supervisor: Dr. Muhammad Usman"
+  supervisors:
+    - "Dr. Muhammad Usman"
+  projects:
+    - title: "Beyond Navigation: Reinforcement Learning for Activity-Based Virtual Crowds (Collective Task Execution)"
+      status: current
+
+- name: Charon Takov
+  category: Masters
+  photo: CharonT.jpg
+  info: Master's Student
+  email:
+  number_educ: 1
+  education1: "Supervisors: Muhammad Usman and Cristiano Politowski"
+  supervisors:
+    - "Muhammad Usman"
+    - "Cristiano Politowski"
+  projects:
+    - title: "Procedural Graph Tools, a procedural generation focused graph editor"
       status: current
 
 # ==========================================
@@ -65,19 +92,29 @@
     - title: "InteractionAtlas: Visualizing Invisible Interactions in Pedestrian Trajectory Data"
       status: current
 
-# ==========================================
-# VISITING STUDENTS
-# ==========================================
+- name: Malasa Khan
+  category: Undergrad
+  photo: MalasaK.jpg
+  info: Undergraduate Student
+  email:
+  number_educ: 0
+  projects:
+    - title: "Knowledge Distillation from Vision-Language Models to Lightweight CNNs for Game-Playing Agents in CoinRun"
+      status: current
 
-- name: Hoorish Ahmad
-  category: Visiting
-  photo: HoorishA.png
-  info: Visiting Student
+- name: Rida Syeda
+  category: Undergrad
+  photo:
+  info: Bachelor of Engineering in Software Engineering
   email:
   number_educ: 1
   education1: "Supervisor: Dr. Muhammad Usman"
   supervisors:
     - "Dr. Muhammad Usman"
   projects:
-    - title: "Beyond Navigation: Reinforcement Learning for Activity-Based Virtual Crowds (Collective Task Execution)"
+    - title: "Knowledge Distillation from Vision-Language Models to Lightweight CNNs for Game-Playing Agents in CoinRun"
       status: current
+
+# ==========================================
+# VISITING STUDENTS
+# ==========================================

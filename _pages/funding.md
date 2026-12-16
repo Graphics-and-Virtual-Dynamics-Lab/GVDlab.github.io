@@ -28,21 +28,29 @@ alt="Ontario Tech University">
 </a>
 
 <p>
-
 The Graphics and Virtual Dynamics Lab is part of the
 Faculty of Science (Computer Science) at Ontario
 Tech University.
-
 </p>
 
 </section>
 
 <section class="lab-section">
 
-<p class="lab-muted">
+<h2>Mitacs</h2>
 
-Additional funding information will be posted as it becomes available.
+<a href="https://www.mitacs.ca/">
 
+<img
+class="lab-funding-logo"
+src="{{ '/images/logopic/mitacs-logo.png' | relative_url }}"
+alt="Mitacs">
+
+</a>
+
+<p>
+The Graphics and Virtual Dynamics Lab acknowledges
+the research funding support provided by Mitacs.
 </p>
 
 </section>
