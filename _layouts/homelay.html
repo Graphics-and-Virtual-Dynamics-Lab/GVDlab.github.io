@@ -31,10 +31,10 @@ layout: default
 
       <div class="lab-gallery-controls"
         id="lab-gallery-controls"
-        style="flex-wrap: wrap;"
         hidden>
 
-        <button type="button" id="lab-gallery-previous"
+        <button type="button"
+          id="lab-gallery-previous"
           aria-label="Previous research image">
           &larr; Previous
         </button>
@@ -45,11 +45,8 @@ layout: default
           1 / {{ gallery_images.size }}
         </span>
 
-        <button type="button" id="lab-gallery-pause">
-          Pause
-        </button>
-
-        <button type="button" id="lab-gallery-next"
+        <button type="button"
+          id="lab-gallery-next"
           aria-label="Next research image">
           Next &rarr;
         </button>
@@ -145,10 +142,8 @@ layout: default
   var previous = document.getElementById('lab-gallery-previous');
   var next = document.getElementById('lab-gallery-next');
   var count = document.getElementById('lab-gallery-count');
-  var pauseButton = document.getElementById('lab-gallery-pause');
 
-  if (!gallery || !controls || !previous ||
-      !next || !count || !pauseButton) {
+  if (!gallery || !controls || !previous || !next || !count) {
     return;
   }
 
@@ -164,9 +159,9 @@ layout: default
   var timer = null;
   var interval = 5000;
 
-  var paused = window.matchMedia(
+  var reducedMotion = window.matchMedia(
     '(prefers-reduced-motion: reduce)'
-  ).matches;
+  );
 
   function showSlide(index) {
 
@@ -185,29 +180,33 @@ layout: default
     if (nextImage) {
       nextImage.loading = 'eager';
     }
+
   }
 
   function stopSlideshow() {
+
     if (timer !== null) {
       clearInterval(timer);
       timer = null;
     }
+
   }
 
   function startSlideshow() {
 
     stopSlideshow();
 
-    if (!paused && !document.hidden) {
+    if (!document.hidden &&
+        !reducedMotion.matches &&
+        !gallery.matches(':hover') &&
+        !gallery.contains(document.activeElement)) {
+
       timer = setInterval(function () {
         showSlide(current + 1);
       }, interval);
-    }
-  }
 
-  function updatePauseButton() {
-    pauseButton.textContent = paused ? 'Play' : 'Pause';
-    count.setAttribute('aria-live', paused ? 'polite' : 'off');
+    }
+
   }
 
   previous.addEventListener('click', function () {
@@ -220,20 +219,28 @@ layout: default
     startSlideshow();
   });
 
-  pauseButton.addEventListener('click', function () {
-    paused = !paused;
-    updatePauseButton();
-    startSlideshow();
+  gallery.addEventListener('mouseenter', stopSlideshow);
+
+  gallery.addEventListener('mouseleave', startSlideshow);
+
+  gallery.addEventListener('focusin', stopSlideshow);
+
+  gallery.addEventListener('focusout', function () {
+    setTimeout(startSlideshow, 0);
   });
 
-  document.addEventListener('visibilitychange', function () {
-    startSlideshow();
-  });
+  document.addEventListener(
+    'visibilitychange',
+    startSlideshow
+  );
+
+  if (reducedMotion.addEventListener) {
+    reducedMotion.addEventListener('change', startSlideshow);
+  }
 
   controls.hidden = false;
 
   showSlide(0);
-  updatePauseButton();
   startSlideshow();
 
 })();
