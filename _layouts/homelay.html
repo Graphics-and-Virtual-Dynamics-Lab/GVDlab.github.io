@@ -4,8 +4,7 @@ layout: default
 
 <div class="lab-page lab-home">
 
-  <section class="lab-home-gallery"
-           aria-label="GVD Lab research gallery">
+  <section class="lab-home-gallery" aria-label="GVD Lab research gallery">
 
     {% assign gallery_images = "lab-slider-3.jpg|lab-slider-1.png|lab-slider-2.jpg|lab-slider-17.jpg|lab-slider-18.jpg|lab-slider-7.jpg|lab-slider-8.png|lab-slider-9.jpg|lab-slider-10.jpg|lab-slider-11.jpg|lab-slider-12.jpg|lab-slider-13.jpg|lab-slider-14.jpg|lab-slider-15.jpg|lab-slider-16.jpg" | split: "|" %}
 
@@ -13,8 +12,7 @@ layout: default
 
       {% for gallery_image in gallery_images %}
 
-      <figure
-        class="lab-gallery-slide"
+      <figure class="lab-gallery-slide"
         data-gallery-slide
         {% unless forloop.first %}hidden{% endunless %}>
 
@@ -23,11 +21,7 @@ layout: default
           <img
             src="{{ site.baseurl }}/images/sliderpic/{{ gallery_image }}"
             alt="{% case gallery_image %}{% when 'lab-slider-3.jpg' %}Virtual outdoor environment and pedestrian navigation{% when 'lab-slider-1.png' %}Three-dimensional indoor environments{% when 'lab-slider-2.jpg' %}Spatial analysis and floorplan visualizations{% when 'lab-slider-17.jpg' %}Simulated pedestrian movement{% when 'lab-slider-18.jpg' %}Crowd simulation and trajectory analysis{% else %}GVD Lab research image {{ forloop.index }}{% endcase %}"
-            {% if forloop.first %}
-            fetchpriority="high"
-            {% else %}
-            loading="lazy"
-            {% endif %}>
+            {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
 
         </div>
 
@@ -36,35 +30,35 @@ layout: default
       {% endfor %}
 
       <div class="lab-gallery-controls"
-           id="lab-gallery-controls"
-           hidden>
+        id="lab-gallery-controls"
+        style="flex-wrap: wrap;"
+        hidden>
 
-        <button type="button"
-                id="lab-gallery-previous"
-                aria-label="Previous research image">
+        <button type="button" id="lab-gallery-previous"
+          aria-label="Previous research image">
           &larr; Previous
         </button>
 
         <span class="lab-gallery-count"
-              id="lab-gallery-count"
-              aria-live="polite">
+          id="lab-gallery-count"
+          aria-live="off">
           1 / {{ gallery_images.size }}
         </span>
 
-        <button type="button"
-                id="lab-gallery-next"
-                aria-label="Next research image">
+        <button type="button" id="lab-gallery-pause">
+          Pause
+        </button>
+
+        <button type="button" id="lab-gallery-next"
+          aria-label="Next research image">
           Next &rarr;
         </button>
 
       </div>
 
       <noscript>
-
         <details>
-
           <summary>View research images</summary>
-
           <ul>
             {% for gallery_image in gallery_images %}
             <li>
@@ -74,9 +68,7 @@ layout: default
             </li>
             {% endfor %}
           </ul>
-
         </details>
-
       </noscript>
 
     </div>
@@ -86,23 +78,21 @@ layout: default
   <div class="lab-home-columns">
 
     <section class="lab-home-about"
-             aria-labelledby="lab-about-title">
+      aria-labelledby="lab-about-title">
 
-      <h1 id="lab-about-title">
-        About GVD Lab
-      </h1>
+      <h1 id="lab-about-title">About GVD Lab</h1>
 
       {{ content }}
 
       <div class="lab-actions">
 
         <a class="lab-button"
-           href="{{ '/research/' | relative_url }}">
+          href="{{ '/research/' | relative_url }}">
           Research
         </a>
 
         <a class="lab-button lab-button-secondary"
-           href="{{ '/publications/' | relative_url }}">
+          href="{{ '/publications/' | relative_url }}">
           Publications
         </a>
 
@@ -111,7 +101,7 @@ layout: default
     </section>
 
     <aside class="lab-home-news"
-           aria-labelledby="lab-news-title">
+      aria-labelledby="lab-news-title">
 
       <h2 id="lab-news-title">News</h2>
 
@@ -122,12 +112,11 @@ layout: default
   </div>
 
   <section class="lab-home-logos"
-           aria-label="Lab and university affiliation">
+    aria-label="Lab and university affiliation">
 
     <a href="{{ '/' | relative_url }}">
 
-      <img
-        class="lab-logo-gvd"
+      <img class="lab-logo-gvd"
         src="{{ '/images/logopic/lab-logo-withName.png' | relative_url }}"
         alt="Graphics and Virtual Dynamics Lab"
         loading="lazy">
@@ -136,8 +125,7 @@ layout: default
 
     <a href="https://ontariotechu.ca/">
 
-      <img
-        class="lab-logo-otu"
+      <img class="lab-logo-otu"
         src="{{ '/images/logopic/otu-logo.png' | relative_url }}"
         alt="Ontario Tech University"
         loading="lazy">
@@ -157,8 +145,10 @@ layout: default
   var previous = document.getElementById('lab-gallery-previous');
   var next = document.getElementById('lab-gallery-next');
   var count = document.getElementById('lab-gallery-count');
+  var pauseButton = document.getElementById('lab-gallery-pause');
 
-  if (!gallery || !controls || !previous || !next || !count) {
+  if (!gallery || !controls || !previous ||
+      !next || !count || !pauseButton) {
     return;
   }
 
@@ -171,6 +161,12 @@ layout: default
   }
 
   var current = 0;
+  var timer = null;
+  var interval = 5000;
+
+  var paused = window.matchMedia(
+    '(prefers-reduced-motion: reduce)'
+  ).matches;
 
   function showSlide(index) {
 
@@ -183,19 +179,62 @@ layout: default
     count.textContent =
       (current + 1) + ' / ' + slides.length;
 
+    var nextIndex = (current + 1) % slides.length;
+    var nextImage = slides[nextIndex].querySelector('img');
+
+    if (nextImage) {
+      nextImage.loading = 'eager';
+    }
+  }
+
+  function stopSlideshow() {
+    if (timer !== null) {
+      clearInterval(timer);
+      timer = null;
+    }
+  }
+
+  function startSlideshow() {
+
+    stopSlideshow();
+
+    if (!paused && !document.hidden) {
+      timer = setInterval(function () {
+        showSlide(current + 1);
+      }, interval);
+    }
+  }
+
+  function updatePauseButton() {
+    pauseButton.textContent = paused ? 'Play' : 'Pause';
+    count.setAttribute('aria-live', paused ? 'polite' : 'off');
   }
 
   previous.addEventListener('click', function () {
     showSlide(current - 1);
+    startSlideshow();
   });
 
   next.addEventListener('click', function () {
     showSlide(current + 1);
+    startSlideshow();
+  });
+
+  pauseButton.addEventListener('click', function () {
+    paused = !paused;
+    updatePauseButton();
+    startSlideshow();
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    startSlideshow();
   });
 
   controls.hidden = false;
 
   showSlide(0);
+  updatePauseButton();
+  startSlideshow();
 
 })();
 </script>
